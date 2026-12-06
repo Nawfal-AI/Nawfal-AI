@@ -49,7 +49,7 @@ Open to: ML Engineer · MLOps Engineer · Computer Vision Engineer · NLP Engine
 
 **Languages** &nbsp; Python · C++ · SQL · Bash  
 **Deep Learning** &nbsp; PyTorch · Ultralytics YOLOv8 · HuggingFace Transformers · PEFT · TRL · Diffusers  
-**CV & Robotics**  OpenCV · GStreamer · ONNX Runtime · ROS 2 · CoppeliaSim 
+**CV & Robotics** &nbsp; OpenCV · GStreamer · ONNX Runtime · ROS 2 · CoppeliaSim 
 **LLM / Agents** &nbsp; LangChain · LangGraph · FAISS · ChromaDB · Sentence Transformers · spaCy · Ragas  
 **MLOps** &nbsp; MLflow · Docker · Kubernetes · Helm · Ansible · GitHub Actions · AWS ECS  
 **Inference & Edge** &nbsp; ONNX · TensorRT · ONNXRuntime · torch.compile · FP16 · INT8 PTQ · NVIDIA Jetson · Qualcomm Dragonwing  
