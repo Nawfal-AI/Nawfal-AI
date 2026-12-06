@@ -15,7 +15,7 @@ Open to: ML Engineer · MLOps Engineer · Computer Vision Engineer · NLP Engine
 | Repository | What it is | Highlights |
 |---|---|---|
 | [aspilanta-fewshot-detection](https://github.com/Nawfal-AI/aspilanta-fewshot-detection) | MSc thesis: rare pest detection from 44 real images using synthetic data generation, YOLOv8 staged transfer learning and CLIP filter | AP@50 = 0.981 on target domain; nine ablations including three that contradicted the design |
-| [yolov8-onnx-infer](https://github.com/Nawfal-AI/yolov8-onnx-infer) | Production C++ YOLOv8 inference node for ROS 2 via ONNX Runtime; drop-in replacement for a Python HSV detector with the same topic API | Letterbox pre-processing · CUDA EP fallback · ~30 FPS on CPU (Apple M2 Pro) · standalone benchmark CLI; targets NVIDIA Jetson and Qualcomm Dragonwing |
+| [yolov8-onnx-infer](https://github.com/Nawfal-AI/yolov8-onnx-infer) | Production C++ YOLOv8 inference node for ROS 2 via ONNX Runtime, with interchangeable video-file, webcam and GStreamer input | C++17 · ONNX Runtime · GStreamer appsink · RTSP / V4L2 / Jetson camera pipeline support · CUDA EP fallback · ~30 FPS CPU inference (Apple M2 Pro) · CMake · standalone benchmark CLI · targets NVIDIA Jetson and Qualcomm Dragonwing |
 | [forward_clear_ep](https://github.com/Nawfal-AI/forward_clear_ep) | End-to-end ROS 2 autonomous obstacle-clearing robot: DJI RoboMaster EP, OpenCV HSV detection, FSM planner, plow arm, simulated in CoppeliaSim | 100% clearance rate · 0 full stops · HSV < 20 ms/frame; YOLOv8 evaluated as drop-in alternative |
 | [yolov8-edge-distillation](https://github.com/Nawfal-AI/yolov8-edge-distillation) | YOLOv8s→YOLOv8n knowledge distillation for edge deployment | 0.9615 mAP@50 at 120.9 FPS, 3.46× smaller; PTQ + ONNX export for Jetson / NPU |
 | [Action-Event-Focused-Captioning](https://github.com/Nawfal-AI/Action-Event-Focused-Captioning) | BLIP / ViT-GPT2 / GIT fine-tuned for action-focused image and video captioning | BLEU/METEOR/ROUGE eval before & after fine-tuning; video activity timeline demo |
@@ -49,7 +49,7 @@ Open to: ML Engineer · MLOps Engineer · Computer Vision Engineer · NLP Engine
 
 **Languages** &nbsp; Python · C++ · SQL · Bash  
 **Deep Learning** &nbsp; PyTorch · Ultralytics YOLOv8 · HuggingFace Transformers · PEFT · TRL · Diffusers  
-**CV & Robotics** &nbsp; OpenCV · ONNX Runtime · ROS 2 · CoppeliaSim  
+**CV & Robotics**  OpenCV · GStreamer · ONNX Runtime · ROS 2 · CoppeliaSim 
 **LLM / Agents** &nbsp; LangChain · LangGraph · FAISS · ChromaDB · Sentence Transformers · spaCy · Ragas  
 **MLOps** &nbsp; MLflow · Docker · Kubernetes · Helm · Ansible · GitHub Actions · AWS ECS  
 **Inference & Edge** &nbsp; ONNX · TensorRT · ONNXRuntime · torch.compile · FP16 · INT8 PTQ · NVIDIA Jetson · Qualcomm Dragonwing  
