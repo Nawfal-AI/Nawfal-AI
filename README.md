@@ -4,7 +4,7 @@
 
 I build end-to-end AI systems: from research prototypes to production deployments with real latency budgets, CI/CD and monitoring. My work spans computer vision, generative models, LLM agents, MLOps platforms and data engineering. Every project here is fully reproducible and ships with tests.
 
-Open to: ML Engineer · MLOps Engineer · Data Engineer · AI Agent Engineer · Applied AI roles
+Open to: ML Engineer · MLOps Engineer · Computer Vision Engineer · NLP Engineer · Data Engineer · AI Agent Engineer · Forward Deployed Engineer · Applied AI roles
 
 📍 Lugano, Switzerland &nbsp;|&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/nawfal-abdul-malick) &nbsp;|&nbsp; 📧 [Gmail](mailto:nawfal1022@gmail.com)
 
@@ -15,6 +15,8 @@ Open to: ML Engineer · MLOps Engineer · Data Engineer · AI Agent Engineer · 
 | Repository | What it is | Highlights |
 |---|---|---|
 | [aspilanta-fewshot-detection](https://github.com/Nawfal-AI/aspilanta-fewshot-detection) | MSc thesis: rare pest detection from 44 real images using synthetic data generation, YOLOv8 staged transfer learning and CLIP filter | AP@50 = 0.981 on target domain; nine ablations including three that contradicted the design |
+| [yolov8-onnx-infer](https://github.com/Nawfal-AI/yolov8-onnx-infer) | Production C++ YOLOv8 inference node for ROS 2 via ONNX Runtime; drop-in replacement for a Python HSV detector with the same topic API | Letterbox pre-processing · CUDA EP fallback · ~30 FPS on CPU (Apple M2 Pro) · standalone benchmark CLI; targets NVIDIA Jetson and Qualcomm Dragonwing |
+| [forward_clear_ep](https://github.com/Nawfal-AI/forward_clear_ep) | End-to-end ROS 2 autonomous obstacle-clearing robot: DJI RoboMaster EP, OpenCV HSV detection, FSM planner, plow arm, simulated in CoppeliaSim | 100% clearance rate · 0 full stops · HSV < 20 ms/frame; YOLOv8 evaluated as drop-in alternative |
 | [yolov8-edge-distillation](https://github.com/Nawfal-AI/yolov8-edge-distillation) | YOLOv8s→YOLOv8n knowledge distillation for edge deployment | 0.9615 mAP@50 at 120.9 FPS, 3.46× smaller; PTQ + ONNX export for Jetson / NPU |
 | [Action-Event-Focused-Captioning](https://github.com/Nawfal-AI/Action-Event-Focused-Captioning) | BLIP / ViT-GPT2 / GIT fine-tuned for action-focused image and video captioning | BLEU/METEOR/ROUGE eval before & after fine-tuning; video activity timeline demo |
 | [BUDDI-Reproduction](https://github.com/Nawfal-AI/BUDDI-Reproduction) | Reproducibility study of CVPR 2024 paper on 3D social pose estimation via diffusion | 3-phase study; novel mechanistic probes (contact density, prior pullback force) beyond the original paper |
@@ -45,11 +47,12 @@ Open to: ML Engineer · MLOps Engineer · Data Engineer · AI Agent Engineer · 
 
 ## 🛠 Tech Stack
 
-**Languages** &nbsp; Python · SQL · Bash  
+**Languages** &nbsp; Python · C++ · SQL · Bash  
 **Deep Learning** &nbsp; PyTorch · Ultralytics YOLOv8 · HuggingFace Transformers · PEFT · TRL · Diffusers  
+**CV & Robotics** &nbsp; OpenCV · ONNX Runtime · ROS 2 · CoppeliaSim  
 **LLM / Agents** &nbsp; LangChain · LangGraph · FAISS · ChromaDB · Sentence Transformers · spaCy · Ragas  
 **MLOps** &nbsp; MLflow · Docker · Kubernetes · Helm · Ansible · GitHub Actions · AWS ECS  
-**Inference** &nbsp; ONNX · TensorRT · ONNXRuntime · torch.compile · FP16 · INT8 PTQ  
+**Inference & Edge** &nbsp; ONNX · TensorRT · ONNXRuntime · torch.compile · FP16 · INT8 PTQ · NVIDIA Jetson · Qualcomm Dragonwing  
 **Data Engineering** &nbsp; WebDataset · DVC · pdfplumber · pandas · NumPy  
 **Monitoring** &nbsp; Prometheus · Grafana · EvidentlyAI · CloudWatch  
 **APIs & Frontend** &nbsp; FastAPI · Streamlit  
