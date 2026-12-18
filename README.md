@@ -38,7 +38,7 @@ Open to: ML Engineer · MLOps Engineer · Computer Vision Engineer · NLP Engine
 
 | Repository | What it is | Highlights |
 |---|---|---|
-| Bank-document-assistant *(private)* | RAG assistant for Swiss banking policy documents | LangChain + ChromaDB + Groq · Ragas faithfulness 0.91, overall 0.87 |
+| [Bank-document-assistant](https://github.com/Nawfal-AI/Bank-document-assistant) | RAG assistant for Swiss banking policy documents | LangChain + ChromaDB + Groq · Ragas faithfulness 0.91, overall 0.87 |
 | [EagleSFT](https://github.com/Nawfal-AI/EagleSFT-Bilingual-Dataset-and-LLM-FineTuning) | 536K-example EN–RU fine-tuning dataset + Qwen2.5 LoRA | Language detection, dedup, translation, quality filtering |
 | [DPO-Safety-Alignment-Phi3](https://github.com/Nawfal-AI/DPO-Safety-Alignment-Phi3) | DPO + QLoRA safety alignment of Phi-3-mini on a single T4 | Toxicity rate 0.00326 → 0.000186 · training health monitoring |
 | [AI-Resume-Skill-Extractor](https://github.com/Nawfal-AI/AI-Resume-Skill-Extractor) | Extracts skills from resume PDFs and scores them against a job description | spaCy + TF-IDF · Streamlit · Docker · pytest + GitHub Actions |
